@@ -1,14 +1,31 @@
 <h1 align="center">Hi 👋, I'm Vidya Krishnan</h1>
-<h3 align="center">Cybersecurity Enthusiast | Full Stack Developer | AI Explorer</h3>
+<h3 align="center">Data Science Professional | Full Stack Developer | AI Explorer</h3>
 
 ---
 
 🎓 **Education**:  
-Currently pursuing a Bachelor's degree in Computer Science with a strong passion for cybersecurity, AI, and full-stack development.
+Computer Science and Engineering graduate (CGPA: 9.12/10) with hands-on Data Science internship experience in data
+preprocessing, exploratory data analysis, clustering and time-series forecasting. Skilled in Python, SQL, Scikit-learn and model
+evaluation, with experience comparing machine learning algorithms and deploying Streamlit applications. Seeking an entry-level
+Data Scientist or Machine Learning role.
 
 ---
 
 ### 🚀 Projects
+   **[World Development Clustering | Unsupervised Machine Learning]
+• Analyzed a country-level dataset containing 29 development indicators to identify groups of countries with similar development
+characteristics.
+• Cleaned and explored data, scaled features, applied Principal Component Analysis (PCA) for dimensionality reduction and
+visualization, and compared K-Means, Hierarchical Clustering, DBSCAN and Gaussian Mixture Models.
+• Generated four K-Means clusters and developed an interactive Streamlit application to explore cluster assignments.
+Tools: Python, Pandas, NumPy, Scikit-learn, PCA, Matplotlib, Seaborn, Streamlit
+**[Energy Consumption Forecasting | Time-Series Modeling]
+• Developed a time-series forecasting workflow using historical energy-consumption data to estimate future consumption.
+• Performed data cleaning, preprocessing, exploratory data analysis and feature engineering; compared ARIMA, SARIMAX,
+LSTM, XGBoost and Random Forest models.
+• Selected XGBoost as the best-performing model in the project comparison and deployed the forecasting application using
+Streamlit.
+Tools: Python, Pandas, NumPy, Scikit-learn, ARIMA, SARIMAX, LSTM, XGBoost, Random Forest, Streamlit
 
 - **[Smart Waste Management System](https://github.com/Vidya111-rrr/Ecosync2.0.git)**  
   IoT + AI-powered solution for efficient waste tracking and management, promoting sustainability in urban areas.
@@ -57,14 +74,21 @@ Currently pursuing a Bachelor's degree in Computer Science with a strong passion
 ---
 
 ### 📜 Certifications
+Certificate of Excellence, ExcelR – Data Science Programme (August 2026).
+• Certificate of Internship, AI Variant – Data Science Internship (May–November 2026).
+• Masters Program in Data Science – Gold Category (93%), FutureSkills Prime / Nasscom IT-ITeS SSC; September, 2026.
+• GATE 2026 – Qualified in Computer Science and Information Technology.
+• Data Science for Engineers (Elite), NPTEL – IIT Madras.
+• Python Foundation Certification– Infosys Springboard.
+• National Techfest XPLORE 2024 – Project Presentation.
 
-- Foundation in Python Programming *(Infosys)*  
+
 
 ---
 
 ### 📫 Contact
 
-- **Email**: dhanyakrishnan284@gmail.com  
+- **Email**: vidyakrishnan6282@gmail.com
 
 > 💬 *Excited to collaborate, innovate, and create impactful tech solutions!*  
 
